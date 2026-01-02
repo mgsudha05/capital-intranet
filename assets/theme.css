@@ -1,0 +1,64 @@
+body {
+    background-color: #f6f9f6;
+}
+
+h1, h2, h3 {
+    color: #1b5e20;
+    font-family: Segoe UI, sans-serif;
+}
+
+div.stButton > button {
+    background-color: #7cb342;
+    color: white;
+    border-radius: 12px;
+    height: 80px;
+    font-size: 16px;
+    border: none;
+}
+
+div.stButton > button:hover {
+    background-color: #558b2f;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    margin-bottom: 15px;
+}
+/* Top Navigation Bar */
+.navbar {
+    background-color: #1b5e20;
+    padding: 12px 30px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.nav-item {
+    color: white;
+    font-size: 16px;
+    margin-right: 25px;
+    display: inline-block;
+    font-weight: 500;
+}
+
+.nav-item:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+/* Hide Streamlit sidebar */
+[data-testid="stSidebar"] {
+    display: none;
+}
+
+/* Remove extra left padding after hiding sidebar */
+section.main {
+    padding-left: 2rem;
+}
+[data-testid="stSidebar"] { display: none; }
+section.main { padding-left: 2rem; }
+
+
+
