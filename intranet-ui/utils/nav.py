@@ -9,7 +9,7 @@ import streamlit as st
 
 #     with c2:
 #         if st.button("📂 Documents", use_container_width=True):
-#             st.switch_page("pages/Documents.py")
+#             st.switch_page("pages/DocumentManager.py")
 
 #     with c3:
 #         if st.button("📰 News", use_container_width=True):
@@ -33,7 +33,7 @@ import streamlit as st
 
 #     with cols[idx]:
 #         if st.button("📂 Documents", use_container_width=True):
-#             st.switch_page("pages/Documents.py")
+#             st.switch_page("pages/DocumentManager.py")
 
 #     with cols[idx + 1]:
 #         if st.button("📰 News", use_container_width=True):
@@ -119,7 +119,7 @@ def top_nav(current_page: str):
         buttons.append(("🏠 Home", "app.py"))
 
     if current_page != "documents":
-        buttons.append(("📂 Documents", "pages/Documents.py"))
+        buttons.append(("📂 Documents", "pages/DocumentManager.py"))
 
     if current_page != "news":
         buttons.append(("📰 News", "pages/News.py"))

@@ -1,0 +1,27 @@
+cd intranet-react-ui
+
+mkdir intranet-react-ui
+cd intranet-react-ui
+
+npm create vite@latest . -- --template react
+npm install
+npm run dev
+
+
+You’ll get a URL like http://localhost:5173.
+
+when hit got error due upgrade the npm version 
+so 
+node -v
+Download Node.js 20 LTS
+Go to official site (important):
+👉 https://nodejs.org/en
+
+Download:
+LTS
+Version 20.x
+Windows x64 .msi
+Install → Next → Next → Finish
+✔ This safely replaces Node 18 
+
+npm i react-router-dom
